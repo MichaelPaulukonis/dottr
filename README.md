@@ -1,46 +1,10 @@
-# pixel8tr
+# dottr - moved
 
-> pixellate images with p5js
+**This repo is no longer developed.** dottr now lives in [genart-monorepo/apps/dottr](https://github.com/MichaelPaulukonis/genart-monorepo/tree/main/apps/dottr), rewritten on p5.js 2.x with its history imported.
 
-This doesn't even work, but I'm going to make it dots (circles) instead
+- Live app: <https://michaelpaulukonis.github.io/dottr/> (deployed from the monorepo)
+- Issues and changes: [genart-monorepo](https://github.com/MichaelPaulukonis/genart-monorepo)
 
-## Build Setup
+<a href="https://github.com/MichaelPaulukonis/genart-monorepo/tree/main/apps/dottr"><img src="https://raw.githubusercontent.com/MichaelPaulukonis/genart-monorepo/main/apps/dottr/docs/screenshots/readme/circles_00.jpg" alt="Circle mosaic of a yellow-and-red image, 19 cells across, with the Tweakpane panel" width="480"></a>
 
-``` bash
-# install dependencies
-$ npm run install
-
-# serve with hot reload at localhost:3000
-$ npm run dev
-
-# build for production and launch server
-$ npm run build
-$ npm run start
-
-# generate static project
-$ npm run generate
-```
-
-## research
-
-- [grid library](https://github.com/musa11971/p5js-grid)
-- [another lib](https://github.com/temchik76/p5js-grid)
-- [color average of region](https://stackoverflow.com/questions/44556692/javascript-get-average-color-from-a-certain-area-of-an-image/44557266)
-- <https://en.wikipedia.org/wiki/Rasterisation>
-- [color avg of circular region](https://sighack.com/post/averaging-rgb-colors-the-right-way)
-- [Dan G's imperfect rectangles](https://codepen.io/RectangleWorld/pen/uznqf)
-- [Dan's imperfect circles](https://codepen.io/RectangleWorld/pen/murei)
-- [faster pixel ops](https://medium.com/@pasquini/lets-build-digital-sand-paintings-with-p5js-a44a3d8587e7)
-- [pixelization theory](https://stackoverflow.com/questions/4047031/help-with-the-theory-behind-a-pixelate-algorithm)
-- ios app for retro-images with [list of pallettes and things](https://8bitartwork.co.uk/)
-
-### grid notes
-
-image: 237 x 485
-pixel: 20 x 20
-
-237 / 20 = 11.85
-11 * 20 = 220
-
-485 / 20 = 24.25
-24 * 20 = 480
+The `gh-pages` branch here still serves the live app. The old Nuxt README is in history: [README.md at c07b907](https://github.com/MichaelPaulukonis/dottr/blob/c07b907/README.md).
