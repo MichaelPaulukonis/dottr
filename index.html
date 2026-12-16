@@ -11,7 +11,7 @@
       body { display: flex; align-items: center; justify-content: center; width: 100vw; height: 100vh; }
       canvas { display: block; }
     </style>
-    <script type="module" crossorigin src="/dottr/assets/main-BXKFPSFu.js"></script>
+    <script type="module" crossorigin src="/dottr/assets/main-DR4olhev.js"></script>
     <link rel="stylesheet" crossorigin href="/dottr/assets/main-B6uyzXzc.css">
   </head>
   <body>
@@ -32,7 +32,9 @@
           <em>centre</em> - the pixel at the cell centre, fast and speckly;
           <em>brightest</em> - the brightest pixel in the cell's circle, pops highlights;
           <em>average</em> (default) - RMS average over the cell's circle;
-          <em>darkest</em> - the darkest pixel in the cell's circle, pops shadows.
+          <em>darkest</em> - the darkest pixel in the cell's circle, pops shadows;
+          <em>percentile</em> - the pixel at a brightness rank (0 darkest, 100 brightest);
+          <em>jitter</em> wobbles the rank per cell in smooth patches, <kbd>r</kbd> reseeds.
         </li>
         <li>
           <strong>Grid</strong>: <em>cells across</em> sets the columns (rows follow the image
